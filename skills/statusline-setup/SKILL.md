@@ -25,8 +25,7 @@ Copies two bundled scripts into the Claude config dir and sets `statusLine`
 
 ## Help
 
-If the argument is `-h`, `--help`, or `help`, read `references/help.md` and
-follow it, then stop.
+If the argument is `-h`, `--help`, or `help`, read `references/help.md` and follow it, then stop.
 
 ## Step 1: Check the prerequisites
 
