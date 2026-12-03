@@ -5,6 +5,7 @@ description: >-
   tokens) and set settings.json's statusLine. Use on "상태줄 설치해줘",
   "statusline 세팅", "/claudecode:statusline-setup". Custom status lines: the
   built-in `statusline-setup` agent.
+disable-model-invocation: true
 license: MIT
 compatibility:
   tools: Bash, Read
