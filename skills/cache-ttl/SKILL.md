@@ -5,6 +5,7 @@ description: >-
   env.ENABLE_PROMPT_CACHING_1H in settings.json. Use on "프롬프트 캐시 1시간으로",
   "cache TTL 5분으로 되돌려", "/claudecode:cache-ttl". Other settings.json keys:
   the built-in `update-config`. Model: `/model`.
+disable-model-invocation: true
 license: MIT
 compatibility:
   tools: Bash, Read
